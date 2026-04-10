@@ -1,0 +1,13 @@
+{
+  "status": 2,
+  "objective": 22.106184000000002,
+  "runtime": 0.04034686088562012,
+  "mip_gap": 0.0,
+  "dual_summary": {
+    "dual_max": 0.0,
+    "dual_mean": 0.0,
+    "dual_nnz": 0
+  },
+  "num_vars": 22563,
+  "num_constrs": 63712
+}

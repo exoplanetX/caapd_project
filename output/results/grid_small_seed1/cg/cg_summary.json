@@ -1,0 +1,13 @@
+{
+  "Total_CPU_Time": 16.835514307022095,
+  "Total_Columns_in_Pool": 24,
+  "RMP_Objective": 44.240004,
+  "Num_Capacity_Constraints": 56,
+  "Num_Slack_Variables": 56,
+  "Total_Slack_Final": 0.0,
+  "Dual_Summary_Final": {
+    "dual_max": 0.0,
+    "dual_mean": 0.0,
+    "dual_nnz": 0
+  }
+}

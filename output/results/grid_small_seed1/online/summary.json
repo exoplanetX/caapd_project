@@ -1,0 +1,9 @@
+{
+  "online_arrival_rate": 0.25,
+  "num_online_requests": 10,
+  "accepted": 0,
+  "rejected": 10,
+  "Admission_Rate": 0.0,
+  "Rejected_High_Congestion_Ratio": 0.0,
+  "avg_reduced_cost_accepted": 0.0
+}

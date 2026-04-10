@@ -1,0 +1,30 @@
+{
+  "request_id": "req_15",
+  "node_time_path": [
+    [
+      "L1_R4_C2",
+      16
+    ],
+    [
+      "L1_R4_C3",
+      17
+    ]
+  ],
+  "time_arcs": [
+    [
+      "L1_R4_C2",
+      "L1_R4_C3",
+      16
+    ]
+  ],
+  "physical_arcs": [
+    [
+      "L1_R4_C2",
+      "L1_R4_C3"
+    ]
+  ],
+  "total_time": 1,
+  "total_energy": 1.29865,
+  "total_cost": 1.103892,
+  "reduced_cost": 0.0
+}

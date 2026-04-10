@@ -1,0 +1,4 @@
+Iteration_ID,RMP_Obj_Value,Columns_Generated,Columns_From_Heuristic,Columns_From_Exact,Subproblem_Time,Total_Slack,Max_Slack,dual_max,dual_mean,dual_nnz
+1,200061.85930399998,0,0,0,7.933836221694946,2.0,1.0,0.0,-3703.703703703704,2
+1,44.240004,4,4,0,7.074339389801025,0.0,0.0,0.0,-3703.703703703704,2
+2,44.240004,0,0,0,9.731710433959961,0.0,0.0,0.0,0.0,0

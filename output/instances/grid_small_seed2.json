@@ -1,0 +1,818 @@
+{
+  "name": "grid_small_seed2",
+  "track": "grid",
+  "seed": 2,
+  "nodes": [
+    "L0_R0_C0",
+    "L0_R0_C1",
+    "L0_R0_C2",
+    "L0_R0_C3",
+    "L0_R0_C4",
+    "L0_R1_C0",
+    "L0_R1_C1",
+    "L0_R1_C2",
+    "L0_R1_C3",
+    "L0_R1_C4",
+    "L0_R2_C0",
+    "L0_R2_C1",
+    "L0_R2_C2",
+    "L0_R2_C3",
+    "L0_R2_C4",
+    "L0_R3_C0",
+    "L0_R3_C1",
+    "L0_R3_C2",
+    "L0_R3_C3",
+    "L0_R3_C4",
+    "L0_R4_C0",
+    "L0_R4_C1",
+    "L0_R4_C2",
+    "L0_R4_C3",
+    "L0_R4_C4",
+    "L1_R0_C0",
+    "L1_R0_C1",
+    "L1_R0_C2",
+    "L1_R0_C3",
+    "L1_R0_C4",
+    "L1_R1_C0",
+    "L1_R1_C1",
+    "L1_R1_C2",
+    "L1_R1_C3",
+    "L1_R1_C4",
+    "L1_R2_C0",
+    "L1_R2_C1",
+    "L1_R2_C2",
+    "L1_R2_C3",
+    "L1_R2_C4",
+    "L1_R3_C0",
+    "L1_R3_C1",
+    "L1_R3_C2",
+    "L1_R3_C3",
+    "L1_R3_C4",
+    "L1_R4_C0",
+    "L1_R4_C1",
+    "L1_R4_C2",
+    "L1_R4_C3",
+    "L1_R4_C4"
+  ],
+  "arcs": [
+    {
+      "tail": "L0_R0_C0",
+      "head": "L0_R0_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C0",
+      "head": "L0_R1_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C0",
+      "head": "L1_R0_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C1",
+      "head": "L0_R0_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C2",
+      "head": "L0_R0_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C2",
+      "head": "L0_R1_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C3",
+      "head": "L0_R0_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C3",
+      "head": "L1_R0_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R0_C4",
+      "head": "L0_R1_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C0",
+      "head": "L0_R1_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C0",
+      "head": "L0_R2_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C1",
+      "head": "L0_R1_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C2",
+      "head": "L0_R1_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C2",
+      "head": "L0_R2_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C2",
+      "head": "L1_R1_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C3",
+      "head": "L0_R1_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R1_C4",
+      "head": "L0_R2_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C0",
+      "head": "L0_R2_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C0",
+      "head": "L0_R3_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C1",
+      "head": "L0_R2_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C1",
+      "head": "L1_R2_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C2",
+      "head": "L0_R2_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C2",
+      "head": "L0_R3_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C3",
+      "head": "L0_R2_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C4",
+      "head": "L0_R3_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R2_C4",
+      "head": "L1_R2_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C0",
+      "head": "L0_R3_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C0",
+      "head": "L0_R4_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C0",
+      "head": "L1_R3_C0",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C1",
+      "head": "L0_R3_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C2",
+      "head": "L0_R3_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C2",
+      "head": "L0_R4_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C3",
+      "head": "L0_R3_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C3",
+      "head": "L1_R3_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R3_C4",
+      "head": "L0_R4_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R4_C0",
+      "head": "L0_R4_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R4_C1",
+      "head": "L0_R4_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R4_C2",
+      "head": "L0_R4_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R4_C2",
+      "head": "L1_R4_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 0.0,
+      "layer": 0
+    },
+    {
+      "tail": "L0_R4_C3",
+      "head": "L0_R4_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 0
+    },
+    {
+      "tail": "L1_R0_C0",
+      "head": "L1_R0_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R0_C1",
+      "head": "L1_R0_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R0_C1",
+      "head": "L1_R1_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R0_C2",
+      "head": "L1_R0_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R0_C3",
+      "head": "L1_R0_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R0_C3",
+      "head": "L1_R1_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C0",
+      "head": "L1_R1_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C1",
+      "head": "L1_R1_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C1",
+      "head": "L1_R2_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C2",
+      "head": "L1_R1_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C3",
+      "head": "L1_R1_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R1_C3",
+      "head": "L1_R2_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C0",
+      "head": "L1_R2_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C1",
+      "head": "L1_R2_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C1",
+      "head": "L1_R3_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C2",
+      "head": "L1_R2_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C3",
+      "head": "L1_R2_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R2_C3",
+      "head": "L1_R3_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C0",
+      "head": "L1_R3_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C1",
+      "head": "L1_R3_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C1",
+      "head": "L1_R4_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C2",
+      "head": "L1_R3_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C3",
+      "head": "L1_R3_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R3_C3",
+      "head": "L1_R4_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R4_C0",
+      "head": "L1_R4_C1",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R4_C1",
+      "head": "L1_R4_C2",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R4_C2",
+      "head": "L1_R4_C3",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    },
+    {
+      "tail": "L1_R4_C3",
+      "head": "L1_R4_C4",
+      "travel_time": 1,
+      "capacity": 1,
+      "length_m": 500,
+      "layer": 1
+    }
+  ],
+  "requests": [
+    {
+      "request_id": "req_0",
+      "origin": "L0_R0_C3",
+      "destination": "L1_R2_C4",
+      "release_time": 2,
+      "latest_arrival": 23,
+      "payload_kg": 3.424,
+      "battery_budget": 25.36,
+      "revenue": 23.395
+    },
+    {
+      "request_id": "req_1",
+      "origin": "L0_R3_C4",
+      "destination": "L0_R4_C4",
+      "release_time": 19,
+      "latest_arrival": 35,
+      "payload_kg": 2.624,
+      "battery_budget": 23.812,
+      "revenue": 13.168
+    },
+    {
+      "request_id": "req_2",
+      "origin": "L1_R0_C2",
+      "destination": "L1_R2_C3",
+      "release_time": 16,
+      "latest_arrival": 37,
+      "payload_kg": 2.405,
+      "battery_budget": 22.449,
+      "revenue": 15.365
+    },
+    {
+      "request_id": "req_3",
+      "origin": "L0_R0_C2",
+      "destination": "L0_R3_C2",
+      "release_time": 11,
+      "latest_arrival": 35,
+      "payload_kg": 3.761,
+      "battery_budget": 27.078,
+      "revenue": 18.472
+    },
+    {
+      "request_id": "req_4",
+      "origin": "L1_R1_C3",
+      "destination": "L1_R2_C4",
+      "release_time": 17,
+      "latest_arrival": 32,
+      "payload_kg": 1.326,
+      "battery_budget": 18.239,
+      "revenue": 16.503
+    },
+    {
+      "request_id": "req_5",
+      "origin": "L0_R1_C3",
+      "destination": "L0_R2_C4",
+      "release_time": 16,
+      "latest_arrival": 37,
+      "payload_kg": 3.995,
+      "battery_budget": 24.745,
+      "revenue": 13.637
+    },
+    {
+      "request_id": "req_6",
+      "origin": "L1_R0_C3",
+      "destination": "L1_R3_C4",
+      "release_time": 16,
+      "latest_arrival": 37,
+      "payload_kg": 3.264,
+      "battery_budget": 21.538,
+      "revenue": 29.62
+    },
+    {
+      "request_id": "req_7",
+      "origin": "L1_R0_C3",
+      "destination": "L1_R1_C4",
+      "release_time": 12,
+      "latest_arrival": 36,
+      "payload_kg": 2.792,
+      "battery_budget": 20.499,
+      "revenue": 15.582
+    },
+    {
+      "request_id": "req_8",
+      "origin": "L1_R1_C1",
+      "destination": "L1_R4_C2",
+      "release_time": 16,
+      "latest_arrival": 37,
+      "payload_kg": 2.816,
+      "battery_budget": 22.547,
+      "revenue": 28.064
+    },
+    {
+      "request_id": "req_9",
+      "origin": "L0_R4_C2",
+      "destination": "L1_R4_C4",
+      "release_time": 17,
+      "latest_arrival": 41,
+      "payload_kg": 2.203,
+      "battery_budget": 20.218,
+      "revenue": 16.493
+    },
+    {
+      "request_id": "req_10",
+      "origin": "L0_R2_C0",
+      "destination": "L0_R4_C3",
+      "release_time": 8,
+      "latest_arrival": 33,
+      "payload_kg": 1.583,
+      "battery_budget": 27.574,
+      "revenue": 24.124
+    },
+    {
+      "request_id": "req_11",
+      "origin": "L1_R1_C2",
+      "destination": "L1_R4_C3",
+      "release_time": 9,
+      "latest_arrival": 25,
+      "payload_kg": 2.211,
+      "battery_budget": 21.666,
+      "revenue": 23.685
+    },
+    {
+      "request_id": "req_12",
+      "origin": "L0_R0_C4",
+      "destination": "L0_R4_C4",
+      "release_time": 0,
+      "latest_arrival": 16,
+      "payload_kg": 3.99,
+      "battery_budget": 19.062,
+      "revenue": 21.488
+    },
+    {
+      "request_id": "req_13",
+      "origin": "L0_R0_C3",
+      "destination": "L0_R4_C4",
+      "release_time": 18,
+      "latest_arrival": 35,
+      "payload_kg": 2.889,
+      "battery_budget": 27.158,
+      "revenue": 25.087
+    },
+    {
+      "request_id": "req_14",
+      "origin": "L0_R1_C3",
+      "destination": "L0_R4_C4",
+      "release_time": 7,
+      "latest_arrival": 23,
+      "payload_kg": 3.803,
+      "battery_budget": 18.604,
+      "revenue": 27.959
+    },
+    {
+      "request_id": "req_15",
+      "origin": "L1_R4_C3",
+      "destination": "L1_R4_C4",
+      "release_time": 1,
+      "latest_arrival": 22,
+      "payload_kg": 1.761,
+      "battery_budget": 20.495,
+      "revenue": 10.469
+    },
+    {
+      "request_id": "req_16",
+      "origin": "L0_R1_C2",
+      "destination": "L0_R4_C4",
+      "release_time": 0,
+      "latest_arrival": 11,
+      "payload_kg": 3.053,
+      "battery_budget": 18.211,
+      "revenue": 15.114
+    },
+    {
+      "request_id": "req_17",
+      "origin": "L0_R2_C0",
+      "destination": "L1_R3_C0",
+      "release_time": 5,
+      "latest_arrival": 15,
+      "payload_kg": 1.849,
+      "battery_budget": 18.432,
+      "revenue": 29.8
+    },
+    {
+      "request_id": "req_18",
+      "origin": "L0_R1_C4",
+      "destination": "L0_R3_C4",
+      "release_time": 0,
+      "latest_arrival": 21,
+      "payload_kg": 3.785,
+      "battery_budget": 24.278,
+      "revenue": 24.954
+    },
+    {
+      "request_id": "req_19",
+      "origin": "L0_R3_C3",
+      "destination": "L0_R4_C4",
+      "release_time": 15,
+      "latest_arrival": 25,
+      "payload_kg": 1.579,
+      "battery_budget": 23.515,
+      "revenue": 22.103
+    }
+  ],
+  "time_horizon": 60,
+  "time_step_minutes": 1,
+  "ground_holding_only": true,
+  "params": {
+    "cost_time": 1.0,
+    "cost_energy": 0.08,
+    "cost_tardiness": 3.0,
+    "P_empty": 1.0,
+    "beta": 0.15,
+    "online_arrival_rate": 0.25,
+    "online_threshold": 0.0,
+    "num_online_requests": 10
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "request_id": "req_18",
+  "node_time_path": [
+    [
+      "L0_R2_C1",
+      17
+    ],
+    [
+      "L1_R2_C1",
+      18
+    ],
+    [
+      "L1_R3_C1",
+      19
+    ]
+  ],
+  "time_arcs": [
+    [
+      "L0_R2_C1",
+      "L1_R2_C1",
+      17
+    ],
+    [
+      "L1_R2_C1",
+      "L1_R3_C1",
+      18
+    ]
+  ],
+  "physical_arcs": [
+    [
+      "L0_R2_C1",
+      "L1_R2_C1"
+    ],
+    [
+      "L1_R2_C1",
+      "L1_R3_C1"
+    ]
+  ],
+  "total_time": 2,
+  "total_energy": 2.1842,
+  "total_cost": 2.1747360000000002,
+  "reduced_cost": 0.0
+}
